@@ -36,7 +36,7 @@ export const TRANSLATIONS = {
       ready: 'Ready',
       module: 'Module',
       file: 'File',
-      version: 'CT Lab v1.0 (Client-Side)',
+      version: 'CT Lab v1.0.1 (Client-Side)',
     },
     dfa: {
       mode: 'Mode:',
@@ -125,7 +125,7 @@ export const TRANSLATIONS = {
       refShortcutsBody:
         'Ctrl+O Open, Ctrl+S Save, Ctrl+Shift+S Save As, Ctrl++ / Ctrl+Shift++ Zoom In, Ctrl+- Zoom Out, Ctrl+0 Reset Zoom.',
       aboutTitle: 'About CT Lab',
-      aboutHeading: 'CT Lab — Computation Theory Lab v1.0',
+      aboutHeading: 'CT Lab — Computation Theory Lab v1.0.1',
       aboutBody:
         'An interactive educational tool for Computation Theory. Presented as an individual student project with an experimental scope, it is not yet intended as a fully verified academic reference pending formal scientific review. Developed by student Mohammed Najm at Al-Kafeel University — College of Science, Department of Artificial Intelligence, under the supervision of Asst. Lect. Fatima Tahseen Ali.',
       aboutSourceLabel: 'Source Code (GitHub):',
@@ -173,7 +173,7 @@ export const TRANSLATIONS = {
       ready: 'جاهز',
       module: 'الوحدة',
       file: 'الملف',
-      version: 'CT Lab v1.0 (يعمل محلياً)',
+      version: 'CT Lab v1.0.1 (يعمل محلياً)',
     },
     dfa: {
       mode: 'الوضع:',
@@ -262,7 +262,7 @@ export const TRANSLATIONS = {
       refShortcutsBody:
         'Ctrl+O فتح، Ctrl+S حفظ، Ctrl+Shift+S حفظ باسم، Ctrl++ أو Ctrl+Shift++ تكبير الواجهة، Ctrl+- تصغير، Ctrl+0 إعادة ضبط الحجم.',
       aboutTitle: 'حول CT Lab',
-      aboutHeading: 'مختبر نظرية الاحتسابية (CT Lab) — الإصدار 1.0',
+      aboutHeading: 'مختبر نظرية الاحتسابية (CT Lab) — الإصدار 1.0.1',
       aboutBody:
         'أداة تعليمية تفاعلية لمادة نظرية الاحتسابية. يُقدَّم هذا العمل كمشروع طلابي فردي ذي طابع تجريبي، ولا يُعد مرجعاً أكاديمياً معتمداً بالكامل لعدم خضوعه للتدقيق العلمي الشامل بعد. طوّره الطالب محمد نجم في جامعة الكفيل — كلية العلوم، قسم الذكاء الاصطناعي، تحت إشراف م.م. فاطمة تحسين علي.',
       aboutSourceLabel: 'المصدر على GitHub:',

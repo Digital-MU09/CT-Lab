@@ -1,4 +1,4 @@
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.0.1';
 export const GITHUB_REPO_URL = 'https://github.com/Digital-MU09/CT-Lab';
 const GITHUB_RELEASES_API =
   'https://api.github.com/repos/Digital-MU09/CT-Lab/releases/latest';
