@@ -1,0 +1,242 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #1e1e1e;
+    background-color: #f0f0f0;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: Consolas, "Courier New", monospace;
+  }
+}
+
+/* Classic 2010-2015 Desktop Controls */
+.win-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  height: 23px;
+  font-size: 12px;
+  color: #1e1e1e;
+  background: linear-gradient(to bottom, #f5f5f5 0%, #e5e5e5 100%);
+  border: 1px solid #adadad;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.win-btn:hover:not(:disabled) {
+  background: linear-gradient(to bottom, #eaf4fc 0%, #d8ecfa 100%);
+  border-color: #0078d7;
+}
+
+.win-btn:active:not(:disabled) {
+  background: linear-gradient(to bottom, #cce4f7 0%, #b8d8f3 100%);
+  border-color: #005499;
+}
+
+.win-btn:disabled {
+  color: #888888;
+  background: #f0f0f0;
+  border-color: #cccccc;
+  cursor: default;
+}
+
+.win-input {
+  height: 22px;
+  padding: 1px 5px;
+  font-size: 12px;
+  color: #1e1e1e;
+  background-color: #ffffff;
+  border: 1px solid #abadb3;
+  border-radius: 0;
+  outline: none;
+}
+
+.win-input:focus {
+  border-color: #0078d7;
+}
+
+/* Force classic light-mode white canvas for React Flow (2010-2015 JFLAP/Visio style) */
+.react-flow {
+  --xy-background-color: #ffffff !important;
+  --xy-background-pattern-dots-color: #d0d0d0 !important;
+  --xy-controls-button-background-color: #f5f5f5 !important;
+  --xy-controls-button-background-color-hover: #e5f1fb !important;
+  --xy-controls-button-color: #1e1e1e !important;
+  --xy-controls-button-border-color: #c8c8c8 !important;
+  --xy-attribution-background-color: rgba(255, 255, 255, 0.85) !important;
+  background-color: #ffffff !important;
+}
+
+.react-flow__background {
+  background-color: #ffffff !important;
+}
+
+/* 2010-2015 Desktop Diagram Workspace (JFLAP / Visio 2013) */
+.ct-diagram-canvas .react-flow__handle {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 2px !important;
+  height: 2px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  border: none !important;
+}
+
+.ct-diagram-canvas .react-flow__node {
+  box-shadow: none !important;
+}
+
+.ct-diagram-canvas .react-flow__controls {
+  box-shadow: none !important;
+  border: 1px solid #adadad !important;
+  border-radius: 0 !important;
+  background: #f0f0f0 !important;
+}
+
+.ct-diagram-canvas .react-flow__controls-button {
+  width: 22px !important;
+  height: 22px !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid #c8c8c8 !important;
+  background: #f5f5f5 !important;
+  color: #1e1e1e !important;
+}
+
+.ct-diagram-canvas .react-flow__controls-button:hover {
+  background: #e5f1fb !important;
+}
+
+.ct-diagram-canvas .react-flow__attribution {
+  font-size: 10px !important;
+  color: #888888 !important;
+  background: transparent !important;
+  padding: 1px 4px !important;
+}
+
+/* ==========================================================================
+   2010-2015 Dark Mode (Visual Studio 2012/2013 Dark Gray Aesthetic)
+   ========================================================================== */
+.dark {
+  color: #dcdcdc;
+  background-color: #2d2d30;
+}
+
+.dark .win-btn {
+  color: #e1e1e1;
+  background: linear-gradient(to bottom, #37373c 0%, #2d2d30 100%);
+  border-color: #4e4e52;
+}
+
+.dark .win-btn:hover:not(:disabled) {
+  background: linear-gradient(to bottom, #3e3e44 0%, #333338 100%);
+  border-color: #007acc;
+}
+
+.dark .win-btn:active:not(:disabled) {
+  background: #007acc;
+  border-color: #007acc;
+  color: #ffffff;
+}
+
+.dark .win-input {
+  color: #e1e1e1;
+  background-color: #1e1e1e;
+  border-color: #434346;
+}
+
+.dark .win-input:focus {
+  border-color: #007acc;
+}
+
+/* Override light Tailwind utility surfaces cleanly inside .dark */
+.dark .bg-\[\#f0f0f0\],
+.dark .bg-\[\#f5f6f7\],
+.dark .bg-\[\#efefef\],
+.dark .bg-\[\#e8e8e8\],
+.dark .bg-\[\#e1e1e1\] {
+  background-color: #2d2d30 !important;
+  color: #dcdcdc !important;
+}
+
+.dark .bg-\[\#f7f7f7\],
+.dark .bg-\[\#dcdcdc\] {
+  background-color: #252526 !important;
+  color: #cccccc !important;
+}
+
+.dark .bg-\[\#ffffff\] {
+  background-color: #1e1e1e !important;
+  color: #dcdcdc !important;
+}
+
+.dark .bg-\[\#cce8ff\],
+.dark .bg-\[\#e5f1fb\] {
+  background-color: #264f78 !important;
+  color: #ffffff !important;
+}
+
+.dark .border-\[\#d0d0d0\],
+.dark .border-\[\#c8c8c8\],
+.dark .border-\[\#b8b8b8\],
+.dark .border-\[\#d8d8d8\],
+.dark .border-\[\#e5e5e5\],
+.dark .border-\[\#abadb3\],
+.dark .border-\[\#c0c0c0\],
+.dark .border-\[\#999999\] {
+  border-color: #3f3f46 !important;
+}
+
+.dark .text-\[\#1e1e1e\],
+.dark .text-\[\#333333\] {
+  color: #dcdcdc !important;
+}
+
+.dark .text-\[\#444444\],
+.dark .text-\[\#555555\],
+.dark .text-\[\#666666\] {
+  color: #a6a6a6 !important;
+}
+
+.dark .hover\:bg-\[\#e5f1fb\]:hover,
+.dark .hover\:bg-\[\#eaeaea\]:hover {
+  background-color: #3e3e42 !important;
+}
+
+.dark .ct-diagram-canvas .react-flow,
+.dark .ct-diagram-canvas .react-flow__background {
+  --xy-background-color: #1e1e1e !important;
+  --xy-background-pattern-dots-color: #2d2d30 !important;
+  background-color: #1e1e1e !important;
+}
+
+.dark .ct-diagram-canvas .react-flow__controls {
+  border-color: #4e4e52 !important;
+  background: #2d2d30 !important;
+}
+
+.dark .ct-diagram-canvas .react-flow__controls-button {
+  background: #333337 !important;
+  border-bottom-color: #434346 !important;
+  color: #dcdcdc !important;
+  fill: #dcdcdc !important;
+}
+
+.dark .ct-diagram-canvas .react-flow__controls-button:hover {
+  background: #3e3e42 !important;
+}
