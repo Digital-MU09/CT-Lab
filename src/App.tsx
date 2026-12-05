@@ -16,6 +16,7 @@ import {
   GITHUB_REPO_URL,
   checkForUpdates,
   getIgnoredUpdateVersion,
+  openExternalUrl,
   setIgnoredUpdateVersion,
   type UpdateInfo,
 } from './utils/updateChecker';
@@ -361,10 +362,12 @@ export function App() {
                     </span>
                     <a
                       href={GITHUB_REPO_URL}
-                      target="_blank"
-                      rel="noreferrer"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        openExternalUrl(GITHUB_REPO_URL);
+                      }}
                       dir="ltr"
-                      className="text-[#0066cc] underline font-mono"
+                      className="text-[#0066cc] underline font-mono cursor-pointer"
                     >
                       {GITHUB_REPO_URL}
                     </a>
@@ -375,15 +378,16 @@ export function App() {
             <div className="px-3 py-2 flex justify-end gap-1.5 bg-[#f0f0f0]">
               {dialog === 'update' && updateInfo ? (
                 <>
-                  <a
-                    href={updateInfo.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    onClick={() => setDialog(null)}
-                    className="win-btn no-underline"
+                  <button
+                    type="button"
+                    onClick={() => {
+                      openExternalUrl(updateInfo.url);
+                      setDialog(null);
+                    }}
+                    className="win-btn"
                   >
                     {t.dialogs.updateNow}
-                  </a>
+                  </button>
                   <button onClick={() => setDialog(null)} className="win-btn">
                     {t.dialogs.remindLater}
                   </button>

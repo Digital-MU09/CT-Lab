@@ -69,3 +69,16 @@ export async function checkForUpdates(): Promise<UpdateInfo | null> {
     return null;
   }
 }
+
+export async function openExternalUrl(url: string): Promise<void> {
+  const win = window as Window & {
+    __TAURI_INTERNALS__?: {
+      invoke?: (cmd: string, args?: Record<string, unknown>) => Promise<unknown>;
+    };
+  };
+  if (win.__TAURI_INTERNALS__?.invoke) {
+    await win.__TAURI_INTERNALS__.invoke('open_external_url', { url });
+  } else {
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }
+}
