@@ -12,4 +12,5 @@ An interactive educational tool for Computation Theory made for Windows(10/11) r
 
 
 Second Year of my college life, first semester. I'm happy with no reason, because if I had a reason to be happy, it will be taken from me no matter how.. :D
+
 5:15 AM, 2026 - December - 5, Saturday.
