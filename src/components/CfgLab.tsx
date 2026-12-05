@@ -209,16 +209,16 @@ export function CfgLab({
               {t.derivation}
             </div>
             <div className="border border-[#c8c8c8] bg-[#ffffff] overflow-auto flex-1">
-              <table dir="ltr" className="w-full border-collapse text-left font-mono text-[12px]">
+              <table dir="ltr" className="w-full border-collapse text-left text-[12px]">
                 <thead>
-                  <tr className="bg-[#efefef] border-b border-[#c8c8c8]">
-                    <th className="px-2 py-1 border-r border-[#d8d8d8] w-[42px]">
+                  <tr className="bg-gradient-to-b from-[#ffffff] to-[#ededed] border-b border-[#c8c8c8] text-[#333333]">
+                    <th className="px-2 py-1 border-r border-[#d8d8d8] w-[42px] font-normal">
                       {t.step}
                     </th>
-                    <th className="px-2 py-1 border-r border-[#d8d8d8]">
+                    <th className="px-2 py-1 border-r border-[#d8d8d8] font-normal">
                       {t.form}
                     </th>
-                    <th className="px-2 py-1">{t.rule}</th>
+                    <th className="px-2 py-1 font-normal">{t.rule}</th>
                   </tr>
                 </thead>
                 <tbody>

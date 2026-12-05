@@ -148,14 +148,14 @@ export function RegexToNfaLab({
             {t.tableTitle}
           </div>
           <div className="border border-[#c8c8c8] bg-[#ffffff] overflow-auto">
-            <table dir="ltr" className="w-full border-collapse text-left font-mono text-[12px]">
+            <table dir="ltr" className="w-full border-collapse text-left text-[12px]">
               <thead>
-                <tr className="bg-[#efefef] border-b border-[#c8c8c8]">
-                  <th className="px-2 py-1 border-r border-[#d8d8d8]">{t.state}</th>
+                <tr className="bg-gradient-to-b from-[#ffffff] to-[#ededed] border-b border-[#c8c8c8] text-[#333333]">
+                  <th className="px-2 py-1 border-r border-[#d8d8d8] font-normal">{t.state}</th>
                   {nfa.alphabet.map((sym) => (
                     <th
                       key={sym}
-                      className="px-2 py-1 border-r border-[#d8d8d8]"
+                      className="px-2 py-1 border-r border-[#d8d8d8] font-normal"
                     >
                       {sym}
                     </th>

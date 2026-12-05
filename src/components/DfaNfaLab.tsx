@@ -261,8 +261,8 @@ export function DfaNfaLab({
                 onClick={() => handleModeChange(m)}
                 className={
                   automaton.mode === m
-                    ? 'px-2 py-0.5 text-[11px] font-semibold bg-[#cce8ff] border border-[#0078d7] text-[#1e1e1e]'
-                    : 'px-2 py-0.5 text-[11px] bg-[#f5f5f5] border border-[#adadad] text-[#333333]'
+                    ? 'px-2.5 h-[22px] text-[11px] font-semibold bg-[#dce8f5] border border-[#5c85b8] text-[#1e1e1e] rounded-[2px]'
+                    : 'px-2.5 h-[22px] text-[11px] bg-gradient-to-b from-[#f5f5f5] to-[#e5e5e5] border border-[#adadad] text-[#333333] rounded-[2px] hover:border-[#7a7a7a]'
                 }
               >
                 {m}
@@ -288,7 +288,7 @@ export function DfaNfaLab({
         {/* Transition Table */}
         <div className="p-2 flex flex-col gap-1.5 flex-1 min-h-0 overflow-auto">
           <div className="flex items-center justify-between">
-            <span className="font-semibold text-[11px] uppercase tracking-wide text-[#444444]">
+            <span className="font-semibold text-[12px] text-[#333333]">
               {t.transitionTable}
             </span>
             <button onClick={handleAddState} className="win-btn">
@@ -297,17 +297,17 @@ export function DfaNfaLab({
           </div>
 
           <div className="border border-[#c8c8c8] bg-[#ffffff] overflow-auto">
-            <table className="w-full border-collapse text-left font-mono text-[12px]">
+            <table className="w-full border-collapse text-left text-[12px]">
               <thead>
-                <tr className="bg-[#efefef] border-b border-[#c8c8c8]">
-                    <th className="px-1.5 py-1 border-r border-[#d8d8d8] w-[48px]">
+                <tr className="bg-gradient-to-b from-[#ffffff] to-[#ededed] border-b border-[#c8c8c8] text-[#333333]">
+                    <th className="px-1.5 py-1 border-r border-[#d8d8d8] w-[48px] font-normal">
                       {t.flags}
                     </th>
-                    <th className="px-2 py-1 border-r border-[#d8d8d8]">{t.state}</th>
+                    <th className="px-2 py-1 border-r border-[#d8d8d8] font-normal">{t.state}</th>
                   {automaton.alphabet.map((sym) => (
                     <th
                       key={sym}
-                      className="px-2 py-1 border-r border-[#d8d8d8]"
+                      className="px-2 py-1 border-r border-[#d8d8d8] font-normal"
                     >
                       {sym}
                     </th>
@@ -331,10 +331,10 @@ export function DfaNfaLab({
                         <button
                           onClick={() => handleSetStart(st.id)}
                           title="Set as Start State"
-                          className={`px-1 text-[11px] border ${
+                          className={`px-1 text-[11px] border rounded-[1px] ${
                             isStart
-                              ? 'bg-[#cce8ff] border-[#0078d7] font-bold'
-                              : 'bg-[#f5f5f5] border-[#cccccc] text-[#888888]'
+                              ? 'bg-[#dce8f5] border-[#5c85b8] text-[#1e1e1e] font-semibold'
+                              : 'bg-[#f5f5f5] border-[#c8c8c8] text-[#888888]'
                           }`}
                         >
                           →
@@ -342,16 +342,16 @@ export function DfaNfaLab({
                         <button
                           onClick={() => handleToggleAccept(st.id)}
                           title="Toggle Accept State"
-                          className={`ml-0.5 px-1 text-[11px] border ${
+                          className={`ml-0.5 px-1 text-[11px] border rounded-[1px] ${
                             isAccept
-                              ? 'bg-[#dff0d8] border-[#2e6b2e] font-bold'
-                              : 'bg-[#f5f5f5] border-[#cccccc] text-[#888888]'
+                              ? 'bg-[#e6e6e6] border-[#707070] text-[#1e1e1e] font-semibold'
+                              : 'bg-[#f5f5f5] border-[#c8c8c8] text-[#888888]'
                           }`}
                         >
                           *
                         </button>
                       </td>
-                      <td className="px-2 py-1 border-r border-[#e5e5e5] font-semibold">
+                      <td className="px-2 py-1 border-r border-[#e5e5e5] font-semibold text-[#1e1e1e]">
                         {st.label}
                       </td>
                       {automaton.alphabet.map((sym) => {
