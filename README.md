@@ -8,4 +8,4 @@
 - **Quiz & Auto-Grader:** Problem bank, lecturer quiz generator, and automated test-case grading.
 
 ## About
-An interactive educational tool for Computation Theory. Presented as an individual student project with an experimental un-academic scope, it is not yet intended as a fully verified academic reference pending formal scientific review. Developed by student Mohammed Najm at Al-Kafeel University, College of Science, Department of Artificial Intelligence, under the supervision of Asst. Lect. Fatima Tahseen Ali.
+An interactive educational tool for Computation Theory made for Windows(10/11) running machines. Presented as an individual student project with an experimental un-academic scope, it is not yet intended as a fully verified academic reference pending formal scientific review. Developed by student Mohammed Najm at Al-Kafeel University, College of Science, Department of Artificial Intelligence, under the supervision of Asst. Lect. Fatima Tahseen Ali.
